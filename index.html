@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-419">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Company: Atención al cliente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado de la empresa -->
+    <header>
+        <h1>🏢 Conecta Company</h1>
+        <p>Soluciones que marcan la diferencia</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <section class="hero">
+            <h2>¿Cómo podemos ayudarte?</h2>
+            <p>
+                Nuestro equipo está disponible para atenderte por chat.<br>
+                Haz clic en el botón de la esquina inferior derecha para iniciar una conversación.
+            </p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>🎓 Inscripciones</h3>
+                <p>Información sobre cursos e inscripciones</p>
+            </div>
+            <div class="card">
+                <h3>🔧 Soporte técnico</h3>
+                <p>Resuelve problemas con nuestra ayuda</p>
+            </div>
+            <div class="card">
+                <h3>💬 Chat en vivo</h3>
+                <p>Habla con un agente ahora</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2024 Conecta Company. Todos los derechos reservados.</p>
+    </footer>
+
+    <script type="text/javascript">
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://conecta-company-maurosb.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', '9ec986e1-3681-451b-b289-d3009eaf32e2');
+  amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', 'QVFJREFIZ1NqZWV5MTExbXUwZXRHZUlvQ2NPT3RQZ1k4bTl0VDhTaTZYcy9YcFVCVHdHWDJlOFVTZFJtcHFma3F4ZzdHeVRCQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNSDdHa1FCYnlQRGZoUDVmQ0FnRVFnQ3Q2TFh2Y0Z0eEw3VGY1aUk2MkRxUlczcHZ1UDh5bjMxRG4yd3lNT0h5RXphdTJ1NVJqelV6SVVEVmo6OmdUVlpXVW9XNDkrenRGeWlrZU52U2Y2Z3NDNTRRK1VMeUU4VzF4eDFNK2dNTTZrZS9KTDlUUkNmQ0l5MytPaHU0aVVxNllBYVlHREl6eUlxdHpUOUFzM1BnWFVJZTY0MTV2Y1hOdnRHYW5DamVoc2RDQnlTRFl0SWhPQzNhZDJpSTI1UzBCNWhBdTY5TE4yME1WWFN1Tlg5N2Iwek5Saz0=');
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
+</body>
+</html>
